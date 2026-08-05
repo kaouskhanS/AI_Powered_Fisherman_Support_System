@@ -236,7 +236,7 @@ npm run dev
 
 ## 👨‍💻 Author
 
-* Kous khan S**
+* Kous khan S and Sujitha A**
 
 - Aspiring Data Analyst
 - Machine Learning Enthusiast
